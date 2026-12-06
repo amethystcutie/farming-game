@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://qg55avb4u5ug" path="res://assets/sprites/character/ame.png" id="1_5amv0"]
 [ext_resource type="Script" uid="uid://dbbcydf7e0tbv" path="res://scripts/player/player_controller.gd" id="1_o1wbr"]
+[ext_resource type="Texture2D" uid="uid://caf3g0r842fj8" path="res://assets/sprites/character/shadow.png" id="2_onh3l"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_o1wbr"]
 radius = 2.0
@@ -36,7 +37,7 @@ tracks/1/keys = {
 
 [sub_resource type="Animation" id="Animation_onh3l"]
 resource_name = "idle"
-length = 0.39999999999999997
+length = 0.4
 loop_mode = 1
 step = 0.1
 tracks/0/type = "value"
@@ -54,7 +55,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_qbh5c"]
 resource_name = "idle_holding"
-length = 0.39999999999999997
+length = 0.4
 loop_mode = 1
 step = 0.1
 tracks/0/type = "value"
@@ -84,7 +85,7 @@ tracks/1/keys = {
 
 [sub_resource type="Animation" id="Animation_12epm"]
 resource_name = "walk"
-length = 0.39999999999999997
+length = 0.4
 loop_mode = 1
 step = 0.1
 tracks/0/type = "value"
@@ -102,7 +103,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_qi7d8"]
 resource_name = "walk_holding"
-length = 0.39999999999999997
+length = 0.4
 loop_mode = 1
 step = 0.1
 tracks/0/type = "value"
@@ -205,10 +206,17 @@ script = ExtResource("1_o1wbr")
 walk_speed = 10.0
 run_speed = 18.0
 
+[node name="Shadow" type="Sprite2D" parent="." unique_id=1311829754]
+z_index = -1
+texture = ExtResource("2_onh3l")
+offset = Vector2(0, -2)
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1961017049]
 zoom = Vector2(2, 2)
+position_smoothing_speed = 15.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=406105531]
+y_sort_enabled = true
 position = Vector2(0, -8)
 texture = ExtResource("1_5amv0")
 hframes = 4

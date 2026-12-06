@@ -5,6 +5,7 @@ extends CharacterBody2D
 @export var acceleration := 500.0
 
 var holding_item := false
+@onready var camera = $Camera2D
 
 func _physics_process(delta: float) -> void:
 	
@@ -27,6 +28,6 @@ func _physics_process(delta: float) -> void:
 	if input_dir.x > 0: $Sprite2D.flip_h = true
 	elif input_dir.x < 0: $Sprite2D.flip_h = false
 	
-	
-	
 	move_and_slide()
+	
+	if Input.is_action_just_pressed("pause"): get_tree().quit()

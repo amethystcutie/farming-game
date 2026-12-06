@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cywmrctn1ukm"]
+
+[node name="Sun" type="DirectionalLight2D" unique_id=1707670486]
+blend_mode = 2
+shadow_enabled = true
+shadow_color = Color(0.0016419934, 0.025688527, 0.054790244, 0.16862746)
+metadata/_edit_group_ = true
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=365092647]
+color = Color(0.12156863, 0.08627451, 0.21176471, 1)
+metadata/_edit_group_ = true
