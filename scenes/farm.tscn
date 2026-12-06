@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://bh6j2y6pvgwsi"]
+
+[ext_resource type="Texture2D" uid="uid://bx6sodaq3qgkf" path="res://icon.svg" id="1_kjpqf"]
+[ext_resource type="Script" uid="uid://cm8wqn6r32vwe" path="res://scripts/nodes/spawn_point.gd" id="2_jjgid"]
+
+[node name="farm" type="Node2D" unique_id=1507912251]
+
+[node name="Node2D" type="Node2D" parent="." unique_id=2047104174]
+modulate = Color(1.5581576, 2.1825233, 0.73333305, 1)
+z_index = -1
+
+[node name="Icon" type="Sprite2D" parent="Node2D" unique_id=1754734044]
+position = Vector2(5, -1)
+texture = ExtResource("1_kjpqf")
+
+[node name="Icon2" type="Sprite2D" parent="Node2D" unique_id=1229580000]
+position = Vector2(200, 39)
+texture = ExtResource("1_kjpqf")
+
+[node name="Icon3" type="Sprite2D" parent="Node2D" unique_id=915565519]
+position = Vector2(88, -52)
+rotation = 2.8599367
+texture = ExtResource("1_kjpqf")
+
+[node name="SpawnPoint" type="Marker2D" parent="." unique_id=210281835]
+position = Vector2(283, -69)
+script = ExtResource("2_jjgid")
+metadata/_custom_type_script = "uid://cm8wqn6r32vwe"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1111769170]
+layer = -10
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=602150368]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.65190196, 0.87786525, 0.92840034, 1)
