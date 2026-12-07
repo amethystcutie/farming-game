@@ -17,9 +17,11 @@ config/icon="res://icon.svg"
 
 [autoload]
 
+Items="*uid://dxlkr27sq5t4g"
 PlayerController="*uid://dt1gdme5n6mom"
 TimeSystem="*uid://e22dh8a8r2wp"
 Sun="*uid://cywmrctn1ukm"
+Inventory="*uid://8wnww8ou7oj5"
 
 [display]
 

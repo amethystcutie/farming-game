@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b6pvigmlt15ie"]
+
+[ext_resource type="Texture2D" uid="uid://cmmv6bbg3shhq" path="res://assets/sprites/objects/crop.png" id="1_rtr4r"]
+
+[node name="crop" type="Node2D" unique_id=1100790904]
+
+[node name="upper" type="Sprite2D" parent="." unique_id=1994964007]
+z_index = -1
+position = Vector2(-16, -16)
+texture = ExtResource("1_rtr4r")
+centered = false
+hframes = 3
+vframes = 2
+frame = 2
+
+[node name="lower" type="Sprite2D" parent="." unique_id=348622505]
+position = Vector2(-16, 0)
+texture = ExtResource("1_rtr4r")
+centered = false
+hframes = 3
+vframes = 2
+frame = 5

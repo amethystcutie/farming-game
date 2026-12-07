@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dxlkr27sq5t4g"]
+
+[ext_resource type="Script" uid="uid://dmiqef8s5hgt5" path="res://scripts/global/items.gd" id="1_uwk64"]
+[ext_resource type="Script" uid="uid://blkrdo67tb85i" path="res://scripts/resources/item.gd" id="2_170cl"]
+[ext_resource type="Material" uid="uid://klorhb5t5h8e" path="res://resources/pixel_material.tres" id="3_45gv6"]
+[ext_resource type="Script" uid="uid://c1dcewwngt2bh" path="res://scripts/resources/crop.gd" id="3_fd15g"]
+[ext_resource type="Texture2D" uid="uid://bk3jsow4nm2x2" path="res://assets/sprites/crops/ferret.png" id="4_45gv6"]
+[ext_resource type="Texture2D" uid="uid://ma6w43b67qbp" path="res://assets/sprites/crops/ferret_seeds.png" id="5_45gv6"]
+
+[sub_resource type="Resource" id="Resource_rtr4r"]
+script = ExtResource("3_fd15g")
+seed_texture = ExtResource("5_45gv6")
+name = "Ferret"
+texture = ExtResource("4_45gv6")
+pixelate = true
+metadata/_custom_type_script = "uid://c1dcewwngt2bh"
+
+[node name="Items" type="Node" unique_id=675938777]
+script = ExtResource("1_uwk64")
+registry = Array[ExtResource("2_170cl")]([SubResource("Resource_rtr4r")])
